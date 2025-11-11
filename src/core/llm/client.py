@@ -2,7 +2,7 @@
 import httpx
 import requests
 
-from ...config import settings
+from ...config.settings import settings
 
 class GPTClient:
     def __init__(self,
